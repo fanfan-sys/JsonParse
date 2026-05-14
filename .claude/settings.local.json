@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(npx vite:*)",
+      "Bash(netstat -ano)",
+      "Bash(grep -E 517[0-9])",
+      "Bash(findstr 5173)",
+      "Bash(findstr \"3002\")",
+      "Bash(taskkill:*)"
+    ]
+  }
+}
